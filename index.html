@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="URBIX — Historia interactiva por el Distrito 17" />
+  <title>URBIX — La voz del barrio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <button class="brand" id="brandButton" aria-label="Ir al inicio">
+      <span class="brand-mark">U</span>
+      <span>URBIX</span>
+    </button>
+    <nav class="nav" aria-label="Navegación principal">
+      <button class="nav-link active" data-view="inicio">Inicio</button>
+      <button class="nav-link" data-view="historia">Historia</button>
+      <button class="nav-link" data-view="personajes">Personajes</button>
+      <button class="nav-link" data-view="mecanicas">Mecánicas</button>
+      <button class="nav-link" data-view="algoritmos">Algoritmos</button>
+    </nav>
+    <button class="sound-btn" id="soundButton" aria-label="Activar sonido">♪</button>
+  </header>
+
+  <main>
+    <section class="view active" id="inicio">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> Distrito 17 · Demo interactiva</p>
+          <h1>EL BARRIO<br><em>ESTÁ EN PELIGRO</em></h1>
+          <p class="lead">NOVACORP quiere borrar su historia. Tus decisiones decidirán si el Distrito 17 conserva su identidad o pierde su voz.</p>
+          <button class="primary-btn" id="startButton">Comenzar misión <span>→</span></button>
+        </div>
+        <div class="hero-art" aria-label="Ilustración urbana del Distrito 17">
+          <div class="sun"></div>
+          <div class="building b1"><i></i><i></i><i></i></div>
+          <div class="building b2"><i></i><i></i><i></i></div>
+          <div class="mural"><b>17</b><small>UNIÓN</small></div>
+          <div class="character noah"><span class="head"></span><span class="body"></span><span class="can"></span></div>
+          <div class="character tania"><span class="head"></span><span class="body"></span></div>
+          <div class="character axel"><span class="head"></span><span class="body"></span></div>
+          <div class="paint paint-a"></div>
+          <div class="paint paint-b"></div>
+        </div>
+      </div>
+      <div class="status-strip">
+        <div><span>PROTAGONISTAS</span><strong>03</strong></div>
+        <div><span>FINALES</span><strong>03</strong></div>
+        <div><span>APOYO BARRIAL</span><strong id="homeSupport">0%</strong></div>
+        <div><span>PRUEBAS</span><strong id="homeEvidence">0/3</strong></div>
+      </div>
+    </section>
+
+    <section class="view" id="historia">
+      <div class="section-heading"><p>01 / El conflicto</p><h2>UNA IDENTIDAD<br><em>QUE DEFENDER</em></h2></div>
+      <div class="story-grid">
+        <article class="story-card featured">
+          <span class="card-number">I</span>
+          <p class="card-tag">El descubrimiento</p>
+          <h3>El mural será borrado</h3>
+          <p>Una mañana, Noah encuentra trabajadores cubriendo el mural más importante del Distrito 17. Esa noche comienzan las obras.</p>
+        </article>
+        <article class="story-card">
+          <span class="card-number">II</span>
+          <p class="card-tag">La investigación</p>
+          <h3>Las promesas son falsas</h3>
+          <p>NOVACORP usa contratos engañosos y amenazas para expulsar a las familias. Dante ofrece información a cambio de confianza.</p>
+        </article>
+        <article class="story-card">
+          <span class="card-number">III</span>
+          <p class="card-tag">La decisión</p>
+          <h3>La voz del barrio</h3>
+          <p>El futuro dependerá de cómo el jugador une, informa y moviliza a la comunidad.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="view" id="personajes">
+      <div class="section-heading"><p>02 / El equipo</p><h2>TRES VOCES.<br><em>UNA MISIÓN.</em></h2></div>
+      <div class="character-grid" id="characterGrid">
+        <article class="profile active" data-character="noah">
+          <div class="portrait portrait-noah"><span>NOAH</span></div>
+          <div class="profile-info"><p>Arte / Memoria</p><h3>NOAH</h3><p>Grafitera que usa el arte para defender la historia del barrio.</p></div>
+        </article>
+        <article class="profile" data-character="tania">
+          <div class="portrait portrait-tania"><span>TANIA</span></div>
+          <div class="profile-info"><p>Baile / Unión</p><h3>TANIA</h3><p>Bailarina que conecta a los jóvenes y comunica a los vecinos.</p></div>
+        </article>
+        <article class="profile" data-character="axel">
+          <div class="portrait portrait-axel"><span>AXEL</span></div>
+          <div class="profile-info"><p>Rap / Denuncia</p><h3>AXEL</h3><p>Rapero que transforma las injusticias en palabras que movilizan.</p></div>
+        </article>
+        <article class="profile" data-character="dante">
+          <div class="portrait portrait-dante"><span>DANTE</span></div>
+          <div class="profile-info"><p>Empresa / Duda</p><h3>DANTE</h3><p>Antiguo amigo de los protagonistas que trabaja para NOVACORP.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="view" id="mecanicas">
+      <div class="section-heading"><p>03 / La partida</p><h2>TUS DECISIONES<br><em>CAMBIAN TODO</em></h2></div>
+      <div class="game-layout">
+        <aside class="metrics">
+          <h3>Estado del barrio</h3>
+          <div class="meter"><div class="meter-head"><span>Apoyo comunitario</span><b id="supportValue">0%</b></div><div class="meter-track"><i id="supportBar"></i></div></div>
+          <div class="meter"><div class="meter-head"><span>Pruebas</span><b id="evidenceValue">0/3</b></div><div class="meter-track evidence"><i id="evidenceBar"></i></div></div>
+          <div class="score-card"><span>Confianza en Dante</span><b id="trustValue">Neutral</b></div>
+        </aside>
+        <div class="dialogue-panel">
+          <div class="progress-line" id="progressLine"><i></i></div>
+          <p class="chapter" id="chapterLabel">Capítulo 1 · El llamado</p>
+          <h3 id="sceneTitle">El mural necesita una respuesta</h3>
+          <p class="scene-text" id="sceneText">Los tres amigos están frente al mural cubierto. ¿Cómo actuarán antes de que llegue la noche?</p>
+          <div class="choices" id="choices"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="algoritmos">
+      <div class="section-heading"><p>04 / Diseño técnico</p><h2>DE LA HISTORIA<br><em>AL CÓDIGO</em></h2></div>
+      <div class="algorithm-grid">
+        <article class="code-card">
+          <div class="code-head"><span>algoritmo_final.js</span><span>JavaScript</span></div>
+          <pre><code><span class="kw">function</span> <span class="fn">calcularFinal</span>(estado) {
+  <span class="kw">const</span> puntuacion =
+    estado.apoyo * <span class="num">2</span> +
+    estado.pruebas * <span class="num">25</span> +
+    estado.confianza;
+
+  <span class="kw">if</span> (estado.pruebas === <span class="num">3</span> &&
+      estado.apoyo >= <span class="num">70</span>)
+    <span class="kw">return</span> <span class="str">"La voz del barrio"</span>;
+
+  <span class="kw">if</span> (estado.apoyo &lt; <span class="num">30</span> ||
+      estado.pruebas === <span class="num">0</span>)
+    <span class="kw">return</span> <span class="str">"El barrio silenciado"</span>;
+
+  <span class="kw">return</span> <span class="str">"Una nueva oportunidad"</span>;
+}</code></pre>
+        </article>
+        <article class="logic-card">
+          <h3>Variables principales</h3>
+          <div class="variable-row"><span>apoyo</span><b>0–100</b></div>
+          <div class="variable-row"><span>pruebas</span><b>0–3</b></div>
+          <div class="variable-row"><span>confianza</span><b>-1 · 0 · 1</b></div>
+          <h3>Árbol de decisiones</h3>
+          <div class="flow">
+            <span>Acciones</span><i>→</i><span>Estado</span><i>→</i><span class="final-chip">Final</span>
+          </div>
+          <p>El sistema guarda el progreso, aplica modificadores y evalúa las prioridades al completar la historia.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
